@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T17:23:52.703107+00:00",
+  "updated": "2026-12-09T19:36:28.942558+00:00",
   "count": 25,
   "items": [
     {
@@ -181,10 +181,10 @@
     {
       "id": "563810",
       "title": "Outlook: Navigate Your Favorite Folders Without Expanding the Folder Pane",
-      "status": "In development",
+      "status": "Rolling out",
       "date": "September CY2026",
       "link": "https://www.microsoft.com/microsoft-365/roadmap?id=563810",
-      "description": "You can now quickly switch between your favorite folders without opening the full folder pane. When the pane is collapsed, your favorite folders appear as a vertical list, giving you one-click access to the folders you use most. Each folder shows unread or total counts so you alw"
+      "description": "<p>You can now quickly switch between your favorite folders without opening the full folder pane. When the pane is collapsed, your favorite folders appear as a vertical list, giving you one-click access to the folders you use most. Each folder shows unread or total counts so you "
     },
     {
       "id": "561648",
