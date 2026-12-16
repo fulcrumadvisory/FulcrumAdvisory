@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-14T23:48:36.414345+00:00",
+  "updated": "2026-12-16T01:42:29.880171+00:00",
   "count": 25,
   "items": [
     {
       "id": "472031",
       "title": "Data Loss Prevention- DLP Policy Change Insights with Security Copilot",
-      "status": "In development",
+      "status": "Cancelled",
       "date": "September CY2027",
       "link": "https://www.microsoft.com/microsoft-365/roadmap?id=472031",
       "description": "<p>Copilot for Security in DLP can summarize DLP policies. This enhancement enables DLP admins to gain insights on coverage of policies viz. location, classifiers and notifications, and more.</p>\n<p>DLP admins can get these insights on all the policies or on few selected policies"
@@ -69,7 +69,7 @@
     {
       "id": "569205",
       "title": "Microsoft Teams: Temporarily pause all notifications",
-      "status": "Rolling out",
+      "status": "Launched",
       "date": "September CY2026",
       "link": "https://www.microsoft.com/microsoft-365/roadmap?id=569205",
       "description": "<p>Users can now temporarily pause all notifications to minimize interruptions and stay focused on important work, meetings, or other priorities, without changing their existing notification settings.</p>"
@@ -125,7 +125,7 @@
     {
       "id": "566858",
       "title": "Microsoft Teams: Clearer text highlighting in dark mode and high contrast mode",
-      "status": "Rolling out",
+      "status": "Launched",
       "date": "September CY2026",
       "link": "https://www.microsoft.com/microsoft-365/roadmap?id=566858",
       "description": "<p>We've improved how highlighted text looks when composing messages in dark mode and high contrast mode, giving you a more consistent editing experience.</p>"
