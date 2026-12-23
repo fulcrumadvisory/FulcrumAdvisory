@@ -1,15 +1,7 @@
 {
-  "updated": "2026-12-22T13:07:54.993415+00:00",
+  "updated": "2026-12-23T12:50:49.485414+00:00",
   "count": 25,
   "items": [
-    {
-      "id": "472031",
-      "title": "Data Loss Prevention- DLP Policy Change Insights with Security Copilot",
-      "status": "Cancelled",
-      "date": "September CY2027",
-      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=472031",
-      "description": "<p>Copilot for Security in DLP can summarize DLP policies. This enhancement enables DLP admins to gain insights on coverage of policies viz. location, classifiers and notifications, and more.</p>\n<p>DLP admins can get these insights on all the policies or on few selected policies"
-    },
     {
       "id": "577792",
       "title": "Dynamics 365 Finance: Core financials - Automatic clearing of centralized bridged vendor payments during bank reconciliation",
@@ -201,6 +193,14 @@
       "date": "September CY2026",
       "link": "https://www.microsoft.com/microsoft-365/roadmap?id=561485",
       "description": "<p>Copilot in Forms is being enabled for Microsoft Forms in Government Cloud environments, bringing end-to-end AI assistance to forms, from creating a form, to refining and sending to analyzing results. This rollout includes key Copilot features such as: - Draft with Copilot - Di"
+    },
+    {
+      "id": "488142",
+      "title": "Microsoft Excel: Extending support for Insights Services to GCC-H and DoD sovereign clouds",
+      "status": "Rolling out",
+      "date": "September CY2026",
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=488142",
+      "description": "<p>GCC-H and DoD sovereign cloud customers will be able to use features in Excel run by Insights Services, including Analyze Data found on the Data tab.</p>"
     }
   ]
 }
